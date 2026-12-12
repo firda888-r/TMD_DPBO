@@ -1,0 +1,12 @@
+
+--compile--
+javac -cp lib/mysql-connector-java-5.1.46-bin.jar -d out src\MainApp.java src\audio\*.java src\views\*.java src\models\*.java src\ViewModel\*.java
+java -cp out;lib/mysql-connector-java-5.1.46-bin.jar MainApp
+
+
+--Credit Assets--
+1. Ball (peluru)  : Freep!k [https://url-shortener.me/566M]
+2. Monster (musuh): opengameart [https://opengameart.org/content/land-torn-monster-sprites]
+3. Game Music     : opengameart [https://opengameart.org/content/play-the-game-8bit]
+4. Background Game: Desain Canva [https://www.canva.com/design/DAG8eN0I59U/e2GjGVsTX5AvKxnA3IWYIg/edit?utm_content=DAG8eN0I59U&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton]
+-- untuk background, menggunakan canva untuk mendesainnya dengan menggunakan elemen (gratis) yang disediakan oleh canva
