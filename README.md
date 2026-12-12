@@ -5,6 +5,9 @@ Game 2D bertema tembak-menembak yang dibuat dengan **Java Swing** dan **MySQL**.
 
 Dibuat sebagai Tugas Masa Depan (TMD) mata kuliah **Desain dan Pemrograman Berorientasi Objek (DPBO)**.
 
+## janji
+Saya Firda Ridzki Utami dengan NIM 2401626 mengerjakan tugas besar dalam mata kuliah Desain pemograman berorientasi objelk untuk keberkahannya maka saya tidak melakukan kecurangan seperti yang telah fi spesifikasikan 
+
 ## Fitur
 
 - Menu utama dengan input username dan leaderboard (klik baris tabel untuk memilih username yang sudah ada)
@@ -107,7 +110,5 @@ Tabel `tbenefit`:
 - **Musik**: [Play the Game (8-bit)](https://opengameart.org/content/play-the-game-8bit), OpenGameArt
 - **Background**: dibuat sendiri di Canva menggunakan elemen gratis
 
-## Penulis
+<img width="731" height="488" alt="Screenshot 2025-12-22 081101" src="https://github.com/user-attachments/assets/5cf0d38f-b2b8-46d4-a3e4-c976a6d956e5" />
 
-**Firda Ridzki Utami**
-Ilmu Komputer, Universitas Pendidikan Indonesia
