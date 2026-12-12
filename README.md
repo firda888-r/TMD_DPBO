@@ -1,5 +1,5 @@
 
-# Monster's World Destroyer
+# Game Monster's World Destroyer
 
 Game 2D bertema tembak-menembak yang dibuat dengan **Java Swing** dan **MySQL**. Pemain menggerakkan karakter kucing, menembak monster, dan menghindari serangan balik mereka. Skor setiap pemain disimpan di database dan ditampilkan sebagai leaderboard di menu utama.
 
